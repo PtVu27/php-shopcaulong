@@ -1,0 +1,20 @@
+<svg width="400" height="400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e"/>
+      <stop offset="100%" style="stop-color:#16213e"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <!-- String reel illustration -->
+  <circle cx="200" cy="180" r="80" fill="none" stroke="#4ecdc4" stroke-width="25"/>
+  <circle cx="200" cy="180" r="40" fill="#1a1a2e" stroke="#4ecdc4" stroke-width="3"/>
+  <!-- String lines -->
+  <line x1="160" y1="180" x2="80" y2="250" stroke="#4ecdc4" stroke-width="3"/>
+  <line x1="240" y1="180" x2="320" y2="250" stroke="#4ecdc4" stroke-width="3"/>
+  <!-- YONEX text -->
+  <text x="200" y="185" font-family="Arial Black" font-size="14" fill="white" text-anchor="middle" font-weight="bold">BG65</text>
+  <!-- Product name -->
+  <text x="200" y="320" font-family="Arial" font-size="16" fill="#aaa" text-anchor="middle">Dây Căng Vợt BG65</text>
+  <text x="200" y="345" font-family="Arial" font-size="12" fill="#666" text-anchor="middle">Badminton String</text>
+</svg>
